@@ -1,0 +1,9 @@
+Unity BuildOps Sandbox
+Unity version: 2022.3.40f1
+Platform: Android
+Build profile: Staging
+Started mock Unity build
+CommandInvokationFailure: Gradle build failed.
+Execution failed for task ':launcher:mergeReleaseResources'.
+com.android.builder.internal.aapt.v2.Aapt2Exception: Android resource linking failed
+Build failed

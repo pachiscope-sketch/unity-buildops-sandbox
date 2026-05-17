@@ -1,0 +1,12 @@
+flowchart TD
+    feature["Feature branch"] --> pr["Pull request"]
+    pr --> ci["CI"]
+    ci --> staging["Staging build"]
+    staging --> checklist["Release checklist"]
+    checklist --> production["Production build"]
+    production --> store["Store submission"]
+    store --> monitoring["Monitoring"]
+    monitoring --> rollback{"Rollback needed?"}
+    rollback -- "No" --> done["Release complete"]
+    rollback -- "Yes" --> previous["Restore previous app/content version"]
+    previous --> monitoring

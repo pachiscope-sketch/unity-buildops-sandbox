@@ -1,0 +1,12 @@
+flowchart LR
+    developer["Developer"] --> github["GitHub"]
+    github --> jenkins["Jenkins"]
+    jenkins --> validate["Validate Parameters"]
+    validate --> unity["Unity Build"]
+    validate --> addressables["Addressables Build"]
+    unity --> storage["Artifact Storage"]
+    addressables --> storage
+    unity --> parser["Build Log Parser"]
+    addressables --> parser
+    parser --> slack["Slack Notification"]
+    storage --> release["Release Candidate Review"]

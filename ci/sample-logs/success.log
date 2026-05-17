@@ -1,0 +1,11 @@
+Unity BuildOps Sandbox
+Unity version: 2022.3.40f1
+Platform: Android
+Build profile: Development
+Build Addressables: true
+Started mock Unity build
+Compiling player scripts
+Building player content
+Build completed successfully
+Unity build result: SUCCESS
+Finished mock Unity build

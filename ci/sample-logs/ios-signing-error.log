@@ -1,0 +1,9 @@
+Unity BuildOps Sandbox
+Unity version: 2022.3.40f1
+Platform: iOS
+Build profile: Production
+Started mock Unity build
+xcodebuild: error: exportArchive failed
+Signing for "BuildOpsSandbox" requires a development team.
+No profiles for 'com.example.buildops.sandbox' were found.
+Build failed
